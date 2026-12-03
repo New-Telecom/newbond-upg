@@ -1,8 +1,8 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-Date: Wed, 02 Dec 2026 13:04:00 +0000
-Valid-Until: Wed, 09 Dec 2026 13:04:00 +0000
+Date: Thu, 03 Dec 2026 12:02:03 +0000
+Valid-Until: Thu, 10 Dec 2026 12:02:03 +0000
 Architectures: amd64
 Codename: estavel
 Components: main
@@ -23,8 +23,8 @@ SHA512:
  cc05c6ef1927d9494840f1da73608569e05b9dad199b89828e224ea683db8db055ddb94fbf15299ce2e4b5e364bde59fc1419c4829df133994dc4bc8fd8224f9             1734 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSUbTmcXROlPDtBg+fXmJ0i/plcsgUCaxAXSwAKCRDXmJ0i/plc
-skdwAQDznCI6ivMw0kuf9IZNRv+z72zPXoX2jr4wE3WNYcU6jgD7BW3PU5hmm08F
-yuPJcAcDfTnWVt6InoSfw59bRiT7oA8=
-=HHQf
+iHUEARYKAB0WIQSUbTmcXROlPDtBg+fXmJ0i/plcsgUCaxFaTQAKCRDXmJ0i/plc
+slpzAP4iY6qRqamJG9B+K9Z3MWpq0T+Mcfcdzgd6cTe6YG5cpQEAo8oO1xv7JTaK
+02rRSNLRKNpK5983+oUseS+QwKFMvw4=
+=1O7G
 -----END PGP SIGNATURE-----

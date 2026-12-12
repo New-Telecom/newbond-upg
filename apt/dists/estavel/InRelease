@@ -1,8 +1,8 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-Date: Fri, 11 Dec 2026 17:35:54 +0000
-Valid-Until: Fri, 18 Dec 2026 17:35:54 +0000
+Date: Sat, 12 Dec 2026 04:24:01 +0000
+Valid-Until: Sat, 19 Dec 2026 04:24:01 +0000
 Architectures: amd64
 Codename: estavel
 Components: main
@@ -10,21 +10,21 @@ Label: NewBond
 Origin: NewBond
 Suite: estavel
 MD5Sum:
- 0b915d6342752f1dbb3060c0b27ee8b8             3226 main/binary-amd64/Packages
- ec8a2cc3494abdfcb4916df310176e39             1744 main/binary-amd64/Packages.gz
+ 2fd9a0caadb7f90e1b07a7107894efc7             3226 main/binary-amd64/Packages
+ b2ec8626a4cda4a354c5b85979335a98             1747 main/binary-amd64/Packages.gz
 SHA1:
- 4989c8b4cca5f07030a9a1ae2932d51b8f8eb47b             3226 main/binary-amd64/Packages
- 01c5bb73775322630eec918721bfae1b5d40d711             1744 main/binary-amd64/Packages.gz
+ 4567dbe876bff298cd03d3c202f951a6eacee3f0             3226 main/binary-amd64/Packages
+ 40171a1a1d56b75f62ba2cc6632aa339d6a5284c             1747 main/binary-amd64/Packages.gz
 SHA256:
- 33017a0e7dd439b44f0e63eed625a8c932a4e353cc900c53b67e2c486c4e4937             3226 main/binary-amd64/Packages
- 57b3f7bc322868f7d8fecb49a2748c56994d1c48a3028493c70a9471c8ac3720             1744 main/binary-amd64/Packages.gz
+ d5feca62b2266df9fdf7b43a383f84e7b0fe7ba01ce5a20acaf49c97db2aef96             3226 main/binary-amd64/Packages
+ e7e5a51ecf079cb1066dfe92df6c4edc03bb53289f2f1ed78d9c079c8e5a86a4             1747 main/binary-amd64/Packages.gz
 SHA512:
- 76edff0ae7acf844dfc4962f59c532147e08bfa5a71cd2fc86fe5d9a8d957227bfce747e9391bee5fc8a2998241d86c41f483f6e1ee6d27728d30cab462556a1             3226 main/binary-amd64/Packages
- dcd50ed28285be67e0054b8e8a9e03b05ab4738611fdf2480800148e850a6c44fad2cf4fb8950afcef83a9f0ed32abf6f19d810f2950abbb2bdaa199a33b00a0             1744 main/binary-amd64/Packages.gz
+ 727060ec8f44fe6fd823aa2d125c28a73f4547c6e9e74a21717586c374f124e409249be633bd4859d863657fb0aab8f0e98966e3ecceba55b747e62a65e3a44b             3226 main/binary-amd64/Packages
+ f85d93f42d78d3226025edc682d60c3bb13edc325ed9b6c7d7eaa524e437e12663479412df9c8e1c4e38d015daf7161819821c24cc8fbfa76d868e08b0d2fc71             1747 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSUbTmcXROlPDtBg+fXmJ0i/plcsgUCaxw0hwAKCRDXmJ0i/plc
-snpBAQDjffAa2m9hUehQ9dR3g8UdDEdCiDwV3xhxFCziE+3oagD/f0xu4adY8oSZ
-ix1yPSa91aXWeLpqD1e9naZzphi+GAg=
-=l7b5
+iHUEARYKAB0WIQSUbTmcXROlPDtBg+fXmJ0i/plcsgUCaxzMaQAKCRDXmJ0i/plc
+skN7AQDxBDZr3cuyWdyd2Cq7BMFPlSn9wSVvsTHPAhNcLVJ0tQEApbToPtRyBpNo
+H1NE6R0/ogwSte0SW/PQ42oynd95Ygs=
+=TmGV
 -----END PGP SIGNATURE-----

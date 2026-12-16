@@ -1,18 +1,18 @@
 Package: newbond-server
 Architecture: amd64
-Version: 0.9.1-campo62
+Version: 0.9.1-campo63
 Priority: optional
 Section: net
 Maintainer: New Telecom <suporte@newtelecom.com.br>
-Installed-Size: 58240
+Installed-Size: 58596
 Depends: systemd, unbound, dns-root-data, wireguard-tools, iproute2, iputils-ping, nftables, ieee-data, snmpd, snmp, systemd-netlogd, default-dbus-system-bus | dbus-system-bus
 Suggests: postgresql-17, timescaledb-2-postgresql-17
-Filename: pool/main/newbond-server_0.9.1-campo62_amd64.deb
-Size: 25419480
-MD5sum: f68db42675aa217e478a774bb3a97bd2
-SHA1: a6b96fe9a67a191fae4fcebb366d419c7e6fbb51
-SHA256: 183bf77fb53eed28b18ea1b4e782f111bf27dc485eadf2665445be451f1c0b95
-SHA512: c41f508e6843903933271898708732e6970b83cb686d1e918de7ed563a06a3ce30bc56db5719f3ca0a733e7a8a683cf9ce868675e4ee8fae230d72f5677781a1
+Filename: pool/main/newbond-server_0.9.1-campo63_amd64.deb
+Size: 25547588
+MD5sum: 7e152081cc2f6ff82fce3087edd84cef
+SHA1: 44fed058d25faaa3c3a1b05034dc6f25d28c00fb
+SHA256: 2d571affd75da592b778c854d0a2c77276ce463447beaf45079e8749b6202cc2
+SHA512: ede3b26301a4fe536e5c3bcaff5028004128b12e61ad5686dbaac045a725e702f551ec114d01354967c6c161a0efd9207bc977b90df789b2c6920fa912087d9e
 Description: NewBond - concentrador
  Ponta de datacenter da agregacao MPTCP do NewBond: recebe as sessoes dos CPE,
  sobrevive a queda de um link sem reconectar, e serve o plano de controlo.

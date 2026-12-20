@@ -1,5 +1,5 @@
-Date: Sun, 20 Dec 2026 12:23:12 +0000
-Valid-Until: Sun, 27 Dec 2026 12:23:12 +0000
+Date: Sun, 20 Dec 2026 17:27:33 +0000
+Valid-Until: Sun, 27 Dec 2026 17:27:33 +0000
 Architectures: amd64
 Codename: estavel
 Components: main
@@ -7,14 +7,14 @@ Label: NewBond
 Origin: NewBond
 Suite: estavel
 MD5Sum:
- a0d22651eb7ed06e94e84028d1b8261b             3226 main/binary-amd64/Packages
- 2491da23b9b228cafefe1b365339f67a             1747 main/binary-amd64/Packages.gz
+ f854e2a06deb048b21ef9e3a642de039             3226 main/binary-amd64/Packages
+ 5b3dc62402ca78ab973106d30942c4ee             1742 main/binary-amd64/Packages.gz
 SHA1:
- 41c0eca405268fdf41228e58bfe2238f41e6cd4c             3226 main/binary-amd64/Packages
- b33ce73a919e4780e43672d91684d995920e57ca             1747 main/binary-amd64/Packages.gz
+ e7af8812006cc5efb9608f8d395ab98023b8020a             3226 main/binary-amd64/Packages
+ 99f8b23871af8ee0db5aee853a17ee387b46ab7a             1742 main/binary-amd64/Packages.gz
 SHA256:
- d708ab24749a638554710c113ff957fc6578c99f5b360d2613b789375be61343             3226 main/binary-amd64/Packages
- b2e42a1437b87e795605aed64ae64989869b1836f623bfed48eeeef3b2fe28d1             1747 main/binary-amd64/Packages.gz
+ 55db553286f68e1179174ffeb05fc6e89df0aa01cafbef13e4a83dfbbc9311f6             3226 main/binary-amd64/Packages
+ 76befbb87fc72820fcf83d29fb66edd5029df1aaf43e714b24242777c3b8ec51             1742 main/binary-amd64/Packages.gz
 SHA512:
- d75b2ce1e94e2615cbd26baa242928581b3160673fde8faa5dc1d6f70796f966d330354c120340cff868449ab34b9e43bd33ff91faac3b3c3c08f8ddafe477ec             3226 main/binary-amd64/Packages
- 2c87d1727e0158cabeda8e3e15b5e1e5f1cf05848500b926d4301a41e1d41a9c0ed2ee409da5cc5c3e58099623bcd8be9aaefbd3c8d7e3e59dd15a359ef8a7db             1747 main/binary-amd64/Packages.gz
+ 23238abc9e8adec46f20c43367d982b7cd4c55193a3077b6aadc3053f8342400e9f5b7bdabd72f4b1c0294d738560219c5877f6f0fa7dc974f5ff724ae9a95fa             3226 main/binary-amd64/Packages
+ fb391f7748f5e8f7e082627e0091868c7a42a4e1b51b0cfce3f209efba3a88501c3e05898712d8c82cd27897427e7f693b9c461d125377616235d61c928ea5a0             1742 main/binary-amd64/Packages.gz
